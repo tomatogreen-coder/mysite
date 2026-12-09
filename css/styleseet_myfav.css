@@ -1,0 +1,36 @@
+/* Noto Serif */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Potta+One&display=swap');
+/* Potta One */
+@import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Potta+One&family=RocknRoll+One&display=swap');
+body{
+  text-align: center;
+  background-image: url(images/eiga2.png);
+  font-size: 40px;
+  color: white;
+}
+body:hover{
+  background-image: url(images/eiga1.png);
+  transition: all 1s;
+}
+h3{
+  color: white;
+  text-shadow: 3px 3px 1px rgb(58, 27, 211);
+}
+.suki{
+  font-family: "Noto Serif JP", serif;
+}
+.horror{
+  font-size: 70px;
+  color: white;
+  text-shadow: 0 0 10px rgb(134, 28, 134), 0 0 25px rgb(124, 16, 124);
+  font-family: "Potta One", system-ui;
+}
+h4{
+  text-shadow: 3px 3px 1px rgb(58, 27, 211);
+}
+ul {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  font-family: "Noto Serif JP", serif;
+}
