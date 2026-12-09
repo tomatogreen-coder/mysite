@@ -4,12 +4,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Potta+One&family=RocknRoll+One&display=swap');
 body{
   text-align: center;
-  background-image: url(images/eiga2.png);
+  background-image: url(../images/eiga2.png);
   font-size: 40px;
   color: white;
 }
 body:hover{
-  background-image: url(images/eiga1.png);
+  background-image: url(../images/eiga1.png);
   transition: all 1s;
 }
 h3{
